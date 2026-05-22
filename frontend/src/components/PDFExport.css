@@ -1,0 +1,98 @@
+.pdf-export {
+  background: #a67c52;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(166, 124, 82, 0.25);
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.export-info {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+  gap: 0.5rem;
+  color: #faf5f0;
+  flex: 1;
+}
+
+.info-text {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.info-text strong {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.first-title {
+  font-size: 0.9rem;
+  opacity: 0.95;
+}
+
+.first-title em {
+  font-style: normal;
+  font-weight: 600;
+  display: inline-block;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.download-btn {
+  padding: 0.85rem 1.8rem;
+  background: #faf5f0;
+  color: #a67c52;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  white-space: nowrap;
+}
+
+.download-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  background: #f5ede4;
+}
+
+.download-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .pdf-export {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .export-info {
+    width: 100%;
+    text-align: center;
+  }
+
+  .button-group {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .download-btn {
+    width: 100%;
+  }
+}

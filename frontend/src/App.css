@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f5ede4;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  color: #5a4a42;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-header {
+  /* background: linear-gradient(135deg, #a67c52 0%, #8b6f47 100%); */
+  /* background: #f5ede4; */
+  color: #faf5f0;
+  /* padding: 1rem 1rem; */
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 1rem;
+  /* box-shadow: 0 10px 40px rgba(166, 124, 82, 0.3); */
+}
+
+.header-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #70481f;
+}
+
+.app-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  font-weight: 300;
+  color: #70481f;
+}
+
+.app-main {
+  min-height: 400px;
+}
+
+.message {
+  max-width: 900px;
+  margin: 0 auto 1.5rem;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-success {
+  background: #f0e8e0;
+  border: 1px solid #d9c4b4;
+  color: #5a4a42;
+}
+
+.message-error {
+  background: #f0ddd0;
+  border: 1px solid #e8cdc0;
+  color: #8b5a47;
+}
+
+.message-close {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.message-close:hover {
+  opacity: 1;
+}
+
+.app-footer {
+  text-align: center;
+  color: #8b7355;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(90, 74, 66, 0.1);
+}
+
+.app-footer p {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  .app-header {
+    padding: 2rem 1.5rem;
+  }
+
+  .app-title {
+    font-size: 1.8rem;
+  }
+
+  .app-subtitle {
+    font-size: 1rem;
+  }
+}
